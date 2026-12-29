@@ -33,3 +33,8 @@
 ## 管理地址
 
 后台管理地址为: <https://xiaozhi.me>
+
+## 相关链接
+
+- 小智 AI 通信协议规范与 ESP32 参考实现主仓：<https://github.com/78/xiaozhi-esp32>
+- 小智 AI 平台使用与通用开发文档（控制台、MCP 等）：<https://docs.xiaozhi.me/zh/>

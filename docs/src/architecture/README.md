@@ -3,7 +3,7 @@ title: 架构设计
 icon: fa-solid fa-sitemap
 ---
 
-随着人工智能技术的快速发展，人们期望能在各类设备上实现智能化。虽然端侧设备的计算能力有限，但是通过云端的强大算力，我们也一样可以实现各类智能应用。xiaozhi就是在这样的背景下诞生的一个开源项目，旨在创造一个轻量的端侧AI语音助手。
+随着人工智能技术的快速发展，人们期望能在各类设备上实现智能化。虽然端侧设备的计算能力有限，但是通过云端的强大算力，我们也一样可以实现各类智能应用。[xiaozhi（78/xiaozhi-esp32）](https://github.com/78/xiaozhi-esp32) 就是在这样的背景下诞生的一个开源项目，旨在创造一个轻量的端侧AI语音助手（平台使用与通用开发文档见 [docs.xiaozhi.me](https://docs.xiaozhi.me/zh/)）。
 
 xiaozhi-sf32则是xiaozhi在SF32系列芯片上的实现。SF32系列芯片是SiFli公司推出的一款高性能、低功耗的SoC芯片，具有丰富的外设接口和强大的处理能力，非常适合用于智能设备。与同类设备相比，SF32系列芯片在性能和功耗方面具有明显优势，特别是在功耗方面，SF32系列芯片的功耗仅为同类设备的1/10左右。
 
@@ -89,7 +89,7 @@ MQTT（Message Queuing Telemetry Transport）是一种轻量级的消息发布/�
 
 WebSocket 是一种在单个 TCP 连接上进行全双工通信的协议，常用于需要实时、低延迟数据交互的场景（如在线聊天、实时游戏、物联网数据推送等）。与 HTTP 不同，WebSocket 连接一旦建立后可持续传输数据，避免了频繁的连接和关闭。
 
-在xiaozhi项目中，我们选择了使用WebSocket作为主要的通信协议。WebSocket能够提供低延迟、实时的双向通信，非常适合用于语音助手这样的应用场景。同时，也是用到了HTTP来作为一些API的接口协议。
+在xiaozhi项目中，我们选择了使用WebSocket作为主要的通信协议（协议报文规范可参考上游 [WebSocket 通信协议文档](https://github.com/78/xiaozhi-esp32/blob/main/docs/websocket_zh.md)）。WebSocket能够提供低延迟、实时的双向通信，非常适合用于语音助手这样的应用场景。同时，也是用到了HTTP来作为一些API的接口协议。
 
 ## 核心架构
 
